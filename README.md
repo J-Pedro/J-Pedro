@@ -1,15 +1,15 @@
 ## João Pedro Jesus
 
-**Software Engineer | Backend Java • Spring Boot | Microservices • REST APIs** · Rio de Janeiro, Brasil
+**Software Engineer | Java | Spring Boot | Microsserviços | APIs REST | Docker | CI/CD** · Rio de Janeiro, Brasil
 
-Sou Software Engineer com mais de 6 anos de experiência em desenvolvimento de software e foco em backend Java. Construo APIs REST, regras de negócio, integrações e microsserviços com Spring Boot, do banco de dados aos testes. Já trabalhei em sistemas de saúde ocupacional, gestão de colaboradores do setor público, ERP com PDV e pagamentos, RH e previdência privada.
+Sou Software Engineer com mais de seis anos de experiência em desenvolvimento de software, com foco em backend Java, APIs REST, microsserviços e integração de sistemas. Desenvolvo e mantenho aplicações com Java e Spring Boot, atuando da implementação de regras de negócio e persistência de dados aos testes automatizados e pipelines de CI/CD.
 
-*Software Engineer with 6+ years of experience in software development, focused on backend Java. I build REST APIs, business rules, integrations and microservices with Spring Boot, from the database to the tests. I have worked on occupational health, public-sector workforce management, ERP with point of sale and payments, HR and private pension systems.*
+*I'm a Software Engineer with more than six years of experience in software development, focused on backend Java, REST APIs, microservices and systems integration. I develop and maintain applications with Java and Spring Boot, from business rules and data persistence to automated tests and CI/CD pipelines.*
 
-### Algumas entregas
+### Principais resultados
 
-- Reduzi a compilação de relatórios JasperReports de 20–30 minutos para cerca de 1 minuto. O time adotou o processo.
-- Integrei um ERP ao gateway de pagamentos Asaas, com Pix, boleto e cartão, usado por clientes em produção.
+- Reduzi o tempo de compilação de relatórios JasperReports de 20–30 minutos para cerca de 1 minuto ao otimizar o processo de build com Maven. A equipe adotou a nova abordagem.
+- Integrei um ERP ao gateway de pagamentos Asaas, viabilizando cobranças via Pix, boleto e cartão utilizadas por clientes em produção.
 - Implementei autenticação e autorização com Spring Security e JWT em dois sistemas.
 
 ### Projetos
@@ -36,7 +36,7 @@ Sou Software Engineer com mais de 6 anos de experiência em desenvolvimento de s
 
 | Período | Empresa | Cargo |
 |---|---|---|
-| out/2025 – atual | Hitss Brasil | Desenvolvedor de Software Full Stack Pleno |
+| out/2025 – atual | Hitss Brasil | Engenheiro de Software Pleno (Full Stack) |
 | nov/2024 – jul/2025 | Montreal | Desenvolvedor Full Stack Pleno |
 | abr/2022 – out/2024 | Calcme | Desenvolvedor Full Stack, de Júnior a Pleno |
 | abr/2021 – abr/2022 | FASOLTI | Estagiário em Desenvolvimento de Software |
